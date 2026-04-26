@@ -1,0 +1,1 @@
+// Compilation converts the whole program to machine code first, while interpretation translates it line-by-line during execution.
